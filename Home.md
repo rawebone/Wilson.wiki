@@ -29,8 +29,8 @@ The framework doesn't have very many concepts but they've been split out here
 for ease of learning.
 
 1. [Installation and Setup](Installation-and-Setup)
-2. [Request Lifecycle](Lifecycle)
-3. [Services](Services)
-4. [Testing](Testing)
-5. [Performance](Performance)
-6. [Internals](Internals)
+2. [Request Lifecycle](Request-Lifecycle)
+3. [Service Location](Service-Location)
+4. [Unit Testing](Unit-Testing)
+5. [Optimizing Performance](Optimizing-Performance)
+6. [Framework Internals](Framework-Internals)
