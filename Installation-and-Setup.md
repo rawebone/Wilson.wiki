@@ -76,4 +76,4 @@ option so that the `.htaccess` rewrite rules can be used:
 
 
 
-## Next: [Request Lifecycle](lifecycle.md)
+## Next: [Request Lifecycle](Request-Lifecycle)
