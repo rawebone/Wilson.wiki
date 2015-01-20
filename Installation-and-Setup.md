@@ -1,5 +1,3 @@
-# Installation and Setup
-
 ## System Requirements
 
 * PHP 5.3 or greater
