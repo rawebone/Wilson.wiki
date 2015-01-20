@@ -97,4 +97,4 @@ $api->dispatch();
 ```
 
 
-## Next: [Internals](Internals)
+## Next: [Internals](Framework-Internals)
