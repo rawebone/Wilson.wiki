@@ -1,5 +1,3 @@
-# Testing
-
 There are a couple of types of testing you can choose to use with Wilson,
 depending on your preference:
 
@@ -96,4 +94,4 @@ class UsersTest extends TestCase
 ```
 
 
-## Next: [Performance](performance.md)
+## Next: [Performance](Performance)

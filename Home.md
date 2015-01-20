@@ -1,5 +1,3 @@
-# Wilson Documentation
-
 Wilson is a lightweight web framework designed to provide a fast, consistent and
 simple system for developing web applications. Its development principles are:
 
@@ -30,9 +28,9 @@ simple system for developing web applications. Its development principles are:
 The framework doesn't have very many concepts but they've been split out here
 for ease of learning.
 
-1. [Installation and Setup](installing.md)
-2. [Request Lifecycle](lifecycle.md)
-3. [Services](services.md)
-4. [Testing](testing.md)
-5. [Performance](performance.md)
-6. [Internals](internals.md)
+1. [Installation and Setup](Installation-and-Setup)
+2. [Request Lifecycle](Lifecycle)
+3. [Services](Services)
+4. [Testing](Testing)
+5. [Performance](Performance)
+6. [Internals](Internals)

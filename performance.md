@@ -1,5 +1,3 @@
-# Performance
-
 As noted in the first part of the documentation, Wilson is designed to be
 as efficient as possible out of the box to create a very small footprint.
 However to get the best performance possible, there are a couple of steps
@@ -99,4 +97,4 @@ $api->dispatch();
 ```
 
 
-## Next: [Internals](internals.md)
+## Next: [Internals](Internals)

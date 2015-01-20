@@ -1,5 +1,3 @@
-# Internals
-
 The following will document the principles guiding the development of Wilson
 for those interested in how the performance has been attained and some of the
 design choices that have been made.

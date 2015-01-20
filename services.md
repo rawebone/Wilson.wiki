@@ -1,5 +1,3 @@
-# Services
-
 When working on an application you quickly find yourself needing to share 
 configured object instances between different parts of your codebase. Some
 systems like Laravel and Symfony provide **Dependency Injection** where your
@@ -102,4 +100,4 @@ They also receive an instance of the `Service` object automatically:
 ```
 
 
-## Next: [Testing](testing.md)
+## Next: [Testing](Testing)

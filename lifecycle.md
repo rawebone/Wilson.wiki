@@ -1,5 +1,3 @@
-# Request Lifecycle
-
 Wilson works by intercepting HTTP **Requests**, routes that request to an
 appropriate **Controller** and then sends a **Response** back to the client.
 Lets start at the start with the `index.php` file we created in 
@@ -283,4 +281,4 @@ $api->notFound = function (Request $request, Response $response, Services $servi
 ```
 
 
-## Next: [Services](services.md)
+## Next: [Services](Services)
