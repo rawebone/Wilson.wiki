@@ -234,6 +234,32 @@ $resp->setHeader("Content-Type", "text/html");
 ```
 
 
+## Convenience Methods
+
+### Response Helper
+
+```php
+
+$response = new Wilson\Http\Response();
+
+// Configure the response in a single hit
+$response->make("Something went wrong", 500, ["Content-Type" => "text/html"]);
+$response->make("This is your content");
+$response->make("Created!", 201);
+
+// Send back JSON
+$response->json(["error" => "error message"], 500);
+$response->json("Custom JSON MIME Type", 200, ["Content-Type" => "application/vnd.io+json"]);
+
+// Stream response data. Useful for delaying action until
+// the body of the request is being sent back
+$response->setBody(function ()  use ($users)
+{
+    echo json_encode($users);
+});
+
+```
+
 ## Advanced Handling 
 
 ### Preparing Requests and Responses
