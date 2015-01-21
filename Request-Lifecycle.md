@@ -251,6 +251,10 @@ $response->make("Created!", 201);
 $response->json(["error" => "error message"], 500);
 $response->json("Custom JSON MIME Type", 200, ["Content-Type" => "application/vnd.io+json"]);
 
+// Send back HTML
+$response->html("<b>Hello!</b>");
+$response->html("<b>Custom MIME Type", 200, ["Content-Type" => "text/xhtml"]);
+
 // Stream response data. Useful for delaying action until
 // the body of the request is being sent back
 $response->setBody(function ()  use ($users)
