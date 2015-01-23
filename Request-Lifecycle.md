@@ -264,6 +264,30 @@ $response->setBody(function ()  use ($users)
 
 ```
 
+
+## Caching
+
+Caching is a working in progress, but there are basic provisions in place to help reduce the amount of work needed to be done in your application.
+
+In general, Wilson allows you to defer processing until after the request has been validated as not being cached:
+
+```php
+
+$response->whenCacheMissed(function () use ($response)
+{
+    $response->setBody("Hello!");
+});
+
+```
+
+The response object can be fully modified during the callback. No headers will have been sent at this point, so you should not try to use this for streaming data. The callback will only be fired when `Response::isNotModified()` returns false.
+
+### Entity Tags
+
+The framework has built in support for validating ETags and If-None-Match headers which will be validating during the sending of the response. If the ETag set against the response matches that on the request the response will be converted to a `304 Not Modified`.
+
+
+
 ## Advanced Handling 
 
 ### Preparing Requests and Responses
