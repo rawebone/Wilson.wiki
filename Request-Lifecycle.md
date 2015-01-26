@@ -262,6 +262,9 @@ $response->setBody(function ()  use ($users)
     echo json_encode($users);
 });
 
+// Send back a HTTP valid datetime:
+$response->setDateHeader("Last-Modified", new DateTime());
+
 ```
 
 
@@ -286,6 +289,18 @@ The response object can be fully modified during the callback. No headers will h
 
 The framework has built in support for validating ETags and If-None-Match headers which will be validating during the sending of the response. If the ETag set against the response matches that on the request the response will be converted to a `304 Not Modified`.
 
+### Cache Control headers
+
+Given the nature of the Cache-Control header and it's associated ties to HTTP 1.0 headers, Wilson ships with an API to handle this gracefully. It can be accessed via the `Response::getCacheControl()` method call and allows for specifying options such as:
+
+```php
+
+$response->getCacheControl()->makePublic()
+                            ->age(400);
+
+```
+
+The framework then generates the necessary headers (such as Expires) when the response is being prepared for sending. See `Wilson\Http\CacheControl` for all supported options.
 
 
 ## Advanced Handling 
