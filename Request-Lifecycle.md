@@ -303,7 +303,25 @@ $response->getCacheControl()->makePublic()
 The framework then generates the necessary headers (such as Expires) when the response is being prepared for sending. See `Wilson\Http\CacheControl` for all supported options.
 
 
-## Advanced Handling 
+## Cookies
+
+The framework has very basic Cookie based on that in Symfony HttpFoundation:
+
+```php
+
+$cookie = $request->getCookie("my_cookie");
+echo $cookie->value, PHP_EOL;
+
+$cookies = $request->getCookies();
+
+$response->addCookie(new Cookie("wilson_cookie", "wilson_rocks"));
+
+```
+
+See the `Wilson\Http\Cookie` object for full capabilities.
+
+
+## Events
 
 ### Preparing Requests and Responses
 
